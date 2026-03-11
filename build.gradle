@@ -1,0 +1,19 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.sage'
+version = '1.0-SNAPSHOT'
+
+subprojects {
+    apply plugin: 'java'
+
+    repositories {
+        mavenCentral()
+    }
+
+    dependencies {
+        annotationProcessor 'org.projectlombok:lombok:1.18.36'
+        implementation 'org.projectlombok:lombok:1.18.36'
+    }
+}

@@ -1,0 +1,33 @@
+version: "3.8"
+
+services:
+  jobmanager:
+    image: flink:2.2.0-scala_2.12
+    container_name: jobmanager
+    hostname: jobmanager
+    command: jobmanager
+    ports:
+      - "8081:8081"
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: jobmanager
+    networks:
+      - flink-network
+
+  taskmanager:
+    image: flink:2.2.0-scala_2.12
+    container_name: taskmanager
+    command: taskmanager
+    depends_on:
+      - jobmanager
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: jobmanager
+    networks:
+      - flink-network
+
+networks:
+  flink-network:
+    driver: bridge
