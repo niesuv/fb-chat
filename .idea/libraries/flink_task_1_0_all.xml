@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="flink_task-1.0-all">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/chat-app/flink_task/build/libs/flink_task-1.0-all.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

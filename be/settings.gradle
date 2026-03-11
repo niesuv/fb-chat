@@ -1,0 +1,4 @@
+rootProject.name = 'chat-app'
+include 'share-dto', 'flink_task', 'relation_core', 'chat-service', 'chat-core'
+
+

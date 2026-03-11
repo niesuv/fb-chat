@@ -1,0 +1,16 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.sage'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation("org.apache.hbase:hbase-client:2.5.3")
+    implementation("org.apache.hbase:hbase:2.5.3")
+    implementation project(":share-dto")
+}
